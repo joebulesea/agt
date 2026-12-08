@@ -6,7 +6,7 @@
 # Claude Code 的更新版保存在 volume `agt-claude-tools`（掛在 /opt/agt-tools，分頁中唯讀）。
 # 專案需要的工具（Rust、Python 套件等）請自行加在下方。
 # base image 釘在 digest（tag 可能被改指到別的內容）；更新時改 digest，或交給 Dependabot。
-FROM node:26-bookworm-slim@sha256:5df79989ed685e09f0a98019db4cebfb22fb9df1a53c0161664a011f7ff6b0f1
+FROM node:26-bookworm-slim@sha256:c54438ba7af5c051f986abcbd084d07111a0c442343f3c27941806a4dddcb57c
 
 RUN apt-get update \
  && apt-get install -y --no-install-recommends \
